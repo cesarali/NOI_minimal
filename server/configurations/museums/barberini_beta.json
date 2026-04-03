@@ -1,0 +1,30 @@
+{
+  "id": "barberini_beta",
+  "name": "Barberini Beta (Provenance)",
+  "description": "Barberini public API backend focused on provenance ownership analytics.",
+  "version": "1.0.0",
+  "enabled": true,
+  "tags": ["museum", "barberini", "beta", "provenance"],
+  "created_at": "2026-02-13T00:00:00Z",
+  "updated_at": "2026-02-13T00:00:00Z",
+  "backend": "barberini_backend",
+  "museum_id": "barberini-beta",
+  "allowed_sources": ["join"],
+  "enabled_tools": [
+    "noi-provenance-ownership-analytics"
+  ],
+  "default_tool_args": {
+    "noi-provenance-ownership-analytics": {
+      "include_evidence": true,
+      "page_size": 100,
+      "max_pages": 10,
+      "max_artworks": 500
+    }
+  },
+  "tool_overrides": {
+    "noi-provenance-ownership-analytics": {
+      "description_override": "Barberini provenance analytics (currently implemented for task='top_buyers_for_artist')."
+    }
+  },
+  "domain_prompt_snippet": "Current museum backend is Barberini beta. Use noi-provenance-ownership-analytics with task top_buyers_for_artist for buyer frequency/time span questions."
+}

@@ -1,0 +1,810 @@
+[
+  {
+    "name": "noi-agent-relations",
+    "description": "Answer agent-centric relationship questions (e.g., which artists had direct relationships with Paul Durand-Ruel). Resolves names to agent IDs when needed and returns relationship edges with evidence.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "direct_relationships",
+            "relationship_summary",
+            "collectors_for_artist",
+            "agents_by_role_in_network"
+          ],
+          "description": "Which relation analysis to run."
+        },
+        "agent_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Primary agent id (API numeric string)."
+        },
+        "agent_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Primary agent name; will be resolved to id via /pub/agents/query."
+        },
+        "relation_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Optional filter on relation categories as returned by /pub/agents/{id}/relationships."
+        },
+        "depth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2,
+          "default": 1,
+          "description": "Traversal depth (1=direct, 2=two-hop)."
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500,
+          "default": 200,
+          "description": "Maximum number of relationship edges to return."
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true,
+          "description": "If true, include citations/snippets pointing to API records that support the relation."
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-artwork-production-and-location",
+    "description": "Answer questions about production constraints and current locations for artworks (artist/time range/location facets).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "paintings_between_years_with_locations",
+            "artworks_by_period_grouped_by_location",
+            "artworks_by_place_and_time"
+          ],
+          "description": "Which production/location analysis to run."
+        },
+        "artist_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Artist/agent id (API numeric string)."
+        },
+        "artist_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Artist name, resolved via /pub/agents/query."
+        },
+        "year_start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Start year (inclusive)."
+        },
+        "year_end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "End year (inclusive)."
+        },
+        "place_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional place id (API numeric string)."
+        },
+        "place_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional place label; resolved via /pub/places/query."
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50,
+          "default": 5
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-provenance-ownership-analytics",
+    "description": "High-level provenance/ownership analytics over cataloguing provenance text. Handles fan-out (artworks->cataloguing) and local parsing/aggregation.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "top_buyers_for_artist",
+            "provenance_gaps_between_years",
+            "forced_sales_between_years",
+            "owned_by_agent",
+            "owned_by_both_agents",
+            "ownership_transfer_network_for_artwork",
+            "buyback_loops_for_artist",
+            "ownership_timeline_for_artwork",
+            "ownership_stats_by_agent_gender"
+          ],
+          "description": "Which provenance/ownership analysis to run."
+        },
+        "artist_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Artist id; used to retrieve artworks via /pub/artworks/query."
+        },
+        "artist_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Artist name; resolved via /pub/agents/query."
+        },
+        "artwork_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Single artwork id; used for artwork-specific tasks."
+        },
+        "artwork_title": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Artwork title; resolved via /pub/artworks/query."
+        },
+        "agent_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Owner/collector agent id."
+        },
+        "agent_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Owner/collector agent name; resolved via /pub/agents/query."
+        },
+        "agent_id_2": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Second agent id for intersection queries."
+        },
+        "agent_name_2": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Second agent name for intersection queries."
+        },
+        "year_start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Start year (inclusive) for gap/forced-sale tasks."
+        },
+        "year_end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "End year (inclusive) for gap/forced-sale tasks."
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        },
+        "max_artworks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5000,
+          "default": 500,
+          "description": "Hard cap to bound fan-out."
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-exhibition-analytics",
+    "description": "Exhibition analytics: participation counts, co-exhibited joins, thematic exhibition lookup, and exhibition/loan networks.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "exhibition_links_two_artists",
+            "impressionist_exhibition_1874_stats",
+            "artworks_exhibited_more_than_n_times",
+            "artworks_in_thematic_exhibitions",
+            "compare_exhibition_histories"
+          ],
+          "description": "Which exhibition analysis to run."
+        },
+        "artist_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artist_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artist_id_2": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artist_name_2": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_id_2": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_title_2": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "theme": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Theme label (e.g., 'Landscape')."
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 5,
+          "description": "Threshold for 'more than n times'."
+        },
+        "year_start": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "year_end": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-auction-analytics",
+    "description": "Auction analytics: auctions that include specific artists/works, organizers/initiators, and time series summaries.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "auctions_for_artist",
+            "auctions_for_artwork",
+            "auction_initiators_and_roles",
+            "auction_price_series"
+          ],
+          "description": "Which auction analysis to run."
+        },
+        "artist_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artist_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "year_start": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "year_end": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-archival-and-publication-search",
+    "description": "Search digitized resources/publications and return ranked evidence for archival questions (letters, essays, publication mentions).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "search_resources",
+            "search_publications",
+            "find_mentions_of_agent",
+            "find_mentions_of_artwork"
+          ],
+          "description": "Which archival/publication search task to run."
+        },
+        "query": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Free text query string."
+        },
+        "agent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 50
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50,
+          "default": 5
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-portrait-and-social-roles",
+    "description": "Agent role queries and portrait relations (who portrayed whom, lists of critics/dealers/collectors, etc.).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "agents_by_profession_or_role",
+            "portraits_by_artist",
+            "who_portrayed_whom"
+          ],
+          "description": "Which role/portrait task to run."
+        },
+        "role": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Role/profession label (critic, dealer, collector, etc.)."
+        },
+        "artist_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artist_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50,
+          "default": 5
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-geo-mobility-and-places",
+    "description": "Place-centric queries: where an artist lived/painted, overlaps, journeys, and place networks built from artworks/exhibitions/resources metadata.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "places_for_artist",
+            "place_overlap_between_agents",
+            "artworks_by_place",
+            "place_network"
+          ],
+          "description": "Which places/mobility task to run."
+        },
+        "agent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_id_2": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_name_2": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "place_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "place_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "year_start": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "year_end": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-cross-source-discrepancy-detection",
+    "description": "Detect inconsistencies across sources (exhibition catalogues vs ownership, title variants across catalogues).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "title_variants_across_catalogues",
+            "depicted_vs_ownership_discrepancies"
+          ],
+          "description": "Which discrepancy detector to run."
+        },
+        "artist_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artist_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artwork_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "noi-historical-event-alignment",
+    "description": "Align artworks/exhibitions to external event timelines (e.g., historical events, movements) using a curated event list (Wikidata or local).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "align_exhibitions_to_events",
+            "align_artworks_to_events"
+          ],
+          "description": "Which alignment task to run."
+        },
+        "event_query": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Event label or search query."
+        },
+        "year_start": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "year_end": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "artist_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "artist_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 100
+        },
+        "max_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        },
+        "include_evidence": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

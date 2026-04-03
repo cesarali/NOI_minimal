@@ -1,0 +1,57 @@
+{
+  "id": "noi_default",
+  "name": "NOI Museum Default",
+  "description": "Default NOI museum backend and tool surface.",
+  "version": "1.0.0",
+  "enabled": true,
+  "tags": [
+    "default",
+    "museum",
+    "noi"
+  ],
+  "created_at": "2026-02-12T00:00:00Z",
+  "updated_at": "2026-02-13T11:44:17Z",
+  "metadata": {},
+  "kind": "museum",
+  "backend": "noi_museum",
+  "museum_id": "noi-museum-default",
+  "allowed_sources": [
+    "artbench",
+    "wikidata",
+    "join"
+  ],
+  "enabled_tools": [
+    "search-by-title",
+    "get-artwork-by-id",
+    "search-for-artist",
+    "get-artwork-by-artist",
+    "search-by-medium"
+  ],
+  "default_tool_args": {
+    "search-by-title": {
+      "source": "join"
+    },
+    "get-artwork-by-id": {
+      "source": "join"
+    },
+    "full-text-search": {
+      "source": "join"
+    },
+    "search-for-artist": {
+      "source": "wikidata"
+    },
+    "get-artwork-by-artist": {
+      "source": "join"
+    },
+    "search-by-medium": {
+      "source": "join"
+    }
+  },
+  "tool_overrides": {
+    "search-by-title": {
+      "description_override": "Search artworks by title and return scored matches with pagination.",
+      "parameter_overrides": null
+    }
+  },
+  "domain_prompt_snippet": "Current museum backend is NOI; prioritize artworks and artists from available museum sources."
+}

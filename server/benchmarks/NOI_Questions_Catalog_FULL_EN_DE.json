@@ -1,0 +1,361 @@
+{
+  "catalog_name": "NOI Questions Catalog",
+  "total_questions": 71,
+  "items": [
+    {
+      "id": 1,
+      "question_de": "Welche Künstler:innen standen in direkter Beziehung zu Paul Durand Ruel?",
+      "question_en": "Which artists had a direct relationship with Paul Durand-Ruel?"
+    },
+    {
+      "id": 2,
+      "question_de": "Wer waren die häufigsten Käufer von Monet Gemälden – und in welchem Zeitraum",
+      "question_en": "Who were the most frequent buyers of Monet paintings—and in which time period?"
+    },
+    {
+      "id": 3,
+      "question_de": "Welche Ausstellung verbindet Renoir und Pissarro miteinander?",
+      "question_en": "Which exhibition links Renoir and Pissarro?"
+    },
+    {
+      "id": 4,
+      "question_de": "Zeige alle Gemälde, die Claude Monet zwischen 1880 und 1885 malte, an ihren heutigen Standorten",
+      "question_en": "Show all paintings that Claude Monet painted between 1880 and 1885, together with their current locations."
+    },
+    {
+      "id": 5,
+      "question_de": "Wie viele/welche Impressionist:innen waren an der Pariser Impressionismus Ausstellung von 1874 beteiligt?",
+      "question_en": "How many—and which—Impressionist artists participated in the Paris Impressionist exhibition of 1874?"
+    },
+    {
+      "id": 6,
+      "question_de": "Finde Werke mit Lücken in der Provenienz zwischen 1933–1945",
+      "question_en": "Find artworks with gaps in provenance between 1933 and 1945."
+    },
+    {
+      "id": 7,
+      "question_de": "Welche Werke wurden mehr als fünfmal in Ausstellungen gezeigt?",
+      "question_en": "Which artworks were exhibited more than five times?"
+    },
+    {
+      "id": 8,
+      "question_de": "Zeige alle Werke, die zwischen 1933 und 1945 zwangsverkauft oder enteignet wurden und ihre enteigneten Eigentümer.",
+      "question_en": "Show all artworks that were forcibly sold or confiscated between 1933 and 1945, and their dispossessed owners."
+    },
+    {
+      "id": 9,
+      "question_de": "Welche Objekte waren im Besitz von Paul Cassirer",
+      "question_en": "Which objects were owned by Paul Cassirer?"
+    },
+    {
+      "id": 10,
+      "question_de": "Welche Objekte waren im Besitz von Paul Cassirer und Paul Durand-Ruel",
+      "question_en": "Which objects were owned by both Paul Cassirer and Paul Durand-Ruel?"
+    },
+    {
+      "id": 11,
+      "question_de": "Erstelle ein visuelles Netzwerk der Eigentümerwechsel für das Werk „Pappeln in Giverny“ von Claude Monet",
+      "question_en": "Create a visual network of ownership transfers for Claude Monet’s work “Poplars in Giverny.”"
+    },
+    {
+      "id": 12,
+      "question_de": "Zeige Werke, deren Titelbezeichnungen in verschiedenen Ausstellungskatalogen variieren.",
+      "question_en": "Show artworks whose titles vary across different exhibition catalogues."
+    },
+    {
+      "id": 13,
+      "question_de": "Zeige Werke, bei denen abgebildete Informationen in einem Ausstellungskatalog von den dokumentierten Besitzdaten abweichen.",
+      "question_en": "Show artworks where the information depicted in an exhibition catalogue differs from the documented ownership data."
+    },
+    {
+      "id": 14,
+      "question_de": "Welche Werke wurden in Ausstellungen zum Thema „Landschaft“ gezeigt?",
+      "question_en": "Which artworks were shown in exhibitions on the theme “Landscape”?"
+    },
+    {
+      "id": 15,
+      "question_de": "Zeige alle Ausstellungen, in denen das Werk „Der Tümpel“ von Claude Monet zu sehen war im Vergleich zum Werk „Verschattete Allee“ von Renoir.",
+      "question_en": "Show all exhibitions in which Claude Monet’s “The Pond” was shown, compared with Renoir’s “Shaded Avenue.”"
+    },
+    {
+      "id": 16,
+      "question_de": "Welche Werke wurden in Ausstellungen zum Thema „Landschaft“ gezeigt?",
+      "question_en": "Which artworks were shown in exhibitions on the theme “Landscape”?"
+    },
+    {
+      "id": 17,
+      "question_de": "Wie haben sich die Auktionspreise für „Les Nymphéas“ von Monet zwischen 1920 und 1950 verändert?",
+      "question_en": "How did auction prices for Monet’s “Les Nymphéas” change between 1920 and 1950?"
+    },
+    {
+      "id": 18,
+      "question_de": "Welche Archivdokumente beziehen sich auf den Verkauf des Werks „Argenteuil am Nachmittag“ von Claude Monet?",
+      "question_en": "Which archival documents relate to the sale of Claude Monet’s work “Argenteuil in the Afternoon”?"
+    },
+    {
+      "id": 19,
+      "question_de": "Gibt es digitalisierte Briefe oder Dokumente zur Planung der ersten Impressionisten-Ausstellung (1874)?",
+      "question_en": "Are there digitized letters or documents related to planning the first Impressionist exhibition (1874)?"
+    },
+    {
+      "id": 20,
+      "question_de": "Welche Museen haben Kunstwerke einander mehrfach ausgeliehen?",
+      "question_en": "Which museums have lent artworks to each other multiple times?"
+    },
+    {
+      "id": 21,
+      "question_de": "Erstelle ein Netzwerkdiagramm von Personen, die als Sammler, Autoren und Händler zu Alfred Sisley agiert haben.",
+      "question_en": "Create a network diagram of people who acted as collectors, authors, and dealers in relation to Alfred Sisley."
+    },
+    {
+      "id": 22,
+      "question_de": "Welche Ausstellungsorte wurden mehrfach von denselben Künstler:innen genutzt (z. B. Salon, unabhängige Ausstellungen)?",
+      "question_en": "Which venues were used repeatedly by the same artists (e.g., the Salon, independent exhibitions)?"
+    },
+    {
+      "id": 23,
+      "question_de": "Welche Ausstellung(en) fand(en) zeitgleich mit politischen Ereignissen (z. B. Pariser Commune 1871) statt – und welche Künstler:innen zeigten dort Werke ?",
+      "question_en": "Which exhibition(s) took place at the same time as political events (e.g., the Paris Commune of 1871), and which artists showed works there?"
+    },
+    {
+      "id": 24,
+      "question_de": "Welche Sammler*innen kauften (mehrfach) direkt von Caillebotte oder Sisley?",
+      "question_en": "Which collectors bought (repeatedly) directly from Caillebotte or Sisley?"
+    },
+    {
+      "id": 25,
+      "question_de": "In welchen Auktionen wurden Werke aus der Sammlung Hasso Plattner zwischen 1900 und 1950 verkauft?",
+      "question_en": "At which auctions were works from the Hasso Plattner collection sold between 1900 and 1950?"
+    },
+    {
+      "id": 26,
+      "question_de": "Welche Werke befanden sich im Eigentum von Frauen?",
+      "question_en": "Which artworks were owned by women?"
+    },
+    {
+      "id": 27,
+      "question_de": "Welche Werke wurden von Frauen gehandelt?",
+      "question_en": "Which artworks were traded by women?"
+    },
+    {
+      "id": 28,
+      "question_de": "In welchen Ländern, Städten und Regionen lebten die Impressionist:innen?",
+      "question_en": "In which countries, cities, and regions did the Impressionist artists live?"
+    },
+    {
+      "id": 29,
+      "question_de": "In welchen Ländern, Städten und Regionen malten die Impressionist:innen?",
+      "question_en": "In which countries, cities, and regions did the Impressionist artists paint?"
+    },
+    {
+      "id": 30,
+      "question_de": "Welche Länder, Städte und Regionen stellten die Impressionist:innen in ihren Kunstwerken dar?",
+      "question_en": "Which countries, cities, and regions did the Impressionist artists depict in their artworks?"
+    },
+    {
+      "id": 31,
+      "question_de": "Kann man daraus ablesen, ob sie die jeweils dargestellte Landschaft vor Ort malten oder an anderen Orten?",
+      "question_en": "Can we infer from this whether they painted the depicted landscapes on site or elsewhere?"
+    },
+    {
+      "id": 32,
+      "question_de": "Wann malten die Impressionist:innen z. Bsp. in Barbizon und wer war gleichzeitig vor Ort/wer nicht?",
+      "question_en": "When did the Impressionist artists paint, for example, in Barbizon—and who was there at the same time (and who was not)?"
+    },
+    {
+      "id": 33,
+      "question_de": "Welche Kunstwerke wurden zur gleichen Zeit wie wichtige internationale Ereignisse erzeugt?",
+      "question_en": "Which artworks were created at the same time as major international events?"
+    },
+    {
+      "id": 34,
+      "question_de": "Welche Händlernetzwerke bestanden zwischen Frankreich und Deutschland?",
+      "question_en": "Which dealer networks existed between France and Germany?"
+    },
+    {
+      "id": 35,
+      "question_de": "Auf welchen Werken Monets befindet sich ein Galerie-Label rückseitig auf dem Keilrahmen?",
+      "question_en": "Which of Monet’s works have a gallery label on the reverse of the stretcher frame?"
+    },
+    {
+      "id": 36,
+      "question_de": "Auf welchen Werken Sisleys befindet sich ein Zollstempel rückseitig auf dem Keilrahmen?",
+      "question_en": "Which of Sisley’s works have a customs stamp on the reverse of the stretcher frame?"
+    },
+    {
+      "id": 37,
+      "question_de": "Auf welchen Werken Renoirs befindet sich ein Label der Galerie Durand-Ruel rückseitig auf dem Keilrahmen?",
+      "question_en": "Which of Renoir’s works have a Durand-Ruel Gallery label on the reverse of the stretcher frame?"
+    },
+    {
+      "id": 38,
+      "question_de": "Auf wie vielen und welchen Werken der Sammlung Hasso Plattner befinden sich rückseitig (keine) Provenienzmerkmale?",
+      "question_en": "On how many—and which—works in the Hasso Plattner collection are there (no) provenance marks on the reverse?"
+    },
+    {
+      "id": 39,
+      "question_de": "Welche Werke hat Claude Monet wann und an wen verkauft oder zurückgekauft?",
+      "question_en": "Which artworks did Claude Monet sell or buy back, when, and to/from whom?"
+    },
+    {
+      "id": 40,
+      "question_de": "Wann und wohin haben Impressionisten größere Reisen unternommen?",
+      "question_en": "When and where did the Impressionists undertake major journeys?"
+    },
+    {
+      "id": 41,
+      "question_de": "Welche Werke sind auf diesen Reisen entstanden?",
+      "question_en": "Which artworks were created on these journeys?"
+    },
+    {
+      "id": 42,
+      "question_de": "Welche Auktionen haben Impressionisten selbst organisiert und welche Werke wurden dabei angeboten und/oder verkauft?",
+      "question_en": "Which auctions did the Impressionists organize themselves, and which works were offered and/or sold there?"
+    },
+    {
+      "id": 43,
+      "question_de": "Welche Auktionen mit impressionistischen Werken haben in Paris in der Zeit zwischen 1870 und 1910 stattgefunden?",
+      "question_en": "Which auctions featuring Impressionist works took place in Paris between 1870 and 1910?"
+    },
+    {
+      "id": 44,
+      "question_de": "Wer waren die Initiatoren der Impressionisten-Auktionen?",
+      "question_en": "Who were the initiators of the Impressionist auctions?"
+    },
+    {
+      "id": 45,
+      "question_de": "Wann und wo haben die Impressionisten-Ausstellungen  in Paris stattgefunden und welche Werke wurden jeweils ausgestellt?",
+      "question_en": "When and where did the Impressionist exhibitions in Paris take place, and which works were exhibited in each?"
+    },
+    {
+      "id": 46,
+      "question_de": "Welche Sammler haben direkt bei Impressionisten Werke gekauft?",
+      "question_en": "Which collectors bought works directly from the Impressionists?"
+    },
+    {
+      "id": 47,
+      "question_de": "Welche Kunsthändler waren zwischen 1870 und 1910 am Handel mit impressionistischer Kunst beteiligt?",
+      "question_en": "Which art dealers were involved in trading Impressionist art between 1870 and 1910?"
+    },
+    {
+      "id": 48,
+      "question_de": "Welche Auftraggeber haben direkt bei den Impressionisten Werke in Auftrag gegeben? Welche Werke?",
+      "question_en": "Which patrons commissioned works directly from the Impressionists—and which works?"
+    },
+    {
+      "id": 49,
+      "question_de": "Welche Preise erzielten impressionistische Werke bei den Verkäufen?",
+      "question_en": "What prices did Impressionist works achieve in sales?"
+    },
+    {
+      "id": 50,
+      "question_de": "Erstelle ein visuelles Netzwerk der Aufenthaltsorte zweier oder mehrerer Impressionisten",
+      "question_en": "Create a visual network of the places of residence/stay of two or more Impressionists."
+    },
+    {
+      "id": 51,
+      "question_de": "Welche Kritiker haben sich zu Lebzeiten der Impressionisten mit ihren Werken/Ausstellungen beschäftigt und darüber geschrieben? Was haben sie geschrieben?",
+      "question_en": "Which critics engaged with the Impressionists’ works/exhibitions during their lifetimes and wrote about them—and what did they write?"
+    },
+    {
+      "id": 52,
+      "question_de": "Welche Sammler und Künstler waren miteinander befreundet oder verwandt?",
+      "question_en": "Which collectors and artists were friends with, or related to, one another?"
+    },
+    {
+      "id": 53,
+      "question_de": "Wo befanden sich die Ateliers und Wohnungen einzelner Künstlerinnen und Künstler und in welchem Zeitraum?",
+      "question_en": "Where were the studios and homes of individual (female and male) artists located, and in what time period?"
+    },
+    {
+      "id": 54,
+      "question_de": "Welche Bars oder Cafés in Paris waren wichtige Treffpunkte der Impressionisten und wer verkehrte dort?",
+      "question_en": "Which bars or cafés in Paris were important meeting places for the Impressionists, and who frequented them?"
+    },
+    {
+      "id": 55,
+      "question_de": "Welche Sammler impressionistischer Werke waren Musiker?",
+      "question_en": "Which collectors of Impressionist works were musicians?"
+    },
+    {
+      "id": 56,
+      "question_de": "Welche Sammler Impressionistuscher Werke waren Schriftsteller?",
+      "question_en": "Which collectors of Impressionist works were writers?"
+    },
+    {
+      "id": 57,
+      "question_de": "Welche Schriftsteller schrieben Vorworte für Kataloge impressionistischer Künstler?",
+      "question_en": "Which writers wrote prefaces for catalogues of Impressionist artists?"
+    },
+    {
+      "id": 58,
+      "question_de": "Welche Sammler wurden von impressionistischen Künstlern portraitiert?",
+      "question_en": "Which collectors were portrayed by Impressionist artists?"
+    },
+    {
+      "id": 59,
+      "question_de": "Welche impressionistischen Künstler wurden von impressionistischen Künstlern portraitiert?",
+      "question_en": "Which Impressionist artists were portrayed by Impressionist artists?"
+    },
+    {
+      "id": 60,
+      "question_de": "Welche Schriftsteller wurden von impressionistischen Künstlern portraitiert?",
+      "question_en": "Which writers were portrayed by Impressionist artists?"
+    },
+    {
+      "id": 61,
+      "question_de": "Welche Musiker wurden von impressionistischen Künstlern portraitiert?",
+      "question_en": "Which musicians were portrayed by Impressionist artists?"
+    },
+    {
+      "id": 62,
+      "question_de": "Welche Händler wurden von impressionistischen Künstlern portraitiert?",
+      "question_en": "Which dealers were portrayed by Impressionist artists?"
+    },
+    {
+      "id": 63,
+      "question_de": "Welche Werke kaufte Winnaretta Singer-Polignac in der Galerie Georges Petit gekauft?",
+      "question_en": "Which works did Winnaretta Singer-Polignac buy at the Georges Petit gallery?"
+    },
+    {
+      "id": 64,
+      "question_de": "Welche Werke hat Bertha Potter Palmer in der Galerie Durand-Ruel gekauft?",
+      "question_en": "Which works did Bertha Potter Palmer buy at the Durand-Ruel gallery?"
+    },
+    {
+      "id": 65,
+      "question_de": "Welche Werke aus dem Musée d'Orsay stammen aus der Sammlung  Bertha Potter Palmer?",
+      "question_en": "Which works in the Musée d’Orsay come from the Bertha Potter Palmer collection?"
+    },
+    {
+      "id": 66,
+      "question_de": "Welche Werke hat Bertha Potter Palmer bei Monet gekauft?",
+      "question_en": "Which works did Bertha Potter Palmer buy from Monet?"
+    },
+    {
+      "id": 67,
+      "question_de": "Wieviele Werke malte Monet 1908 in Venedig?",
+      "question_en": "How many works did Monet paint in Venice in 1908?"
+    },
+    {
+      "id": 68,
+      "question_de": "Wie oft hat Monet den Palazzo Contarini gemalt?",
+      "question_en": "How many times did Monet paint the Palazzo Contarini?"
+    },
+    {
+      "id": 69,
+      "question_de": "Wieviele Werke hat Durand-Ruel 1886 auf seiner ersten Ausstellung in New York?",
+      "question_en": "How many works did Durand-Ruel show at his first exhibition in New York in 1886?"
+    },
+    {
+      "id": 70,
+      "question_de": "Wo hat Winnaretta Singer Malerei studiert?",
+      "question_en": "Where did Winnaretta Singer study painting?"
+    },
+    {
+      "id": 71,
+      "question_de": "Welche amerikanischen Sammler der Impressionsten wohnten in Venedig?",
+      "question_en": "Which American collectors of the Impressionists lived in Venice?"
+    }
+  ]
+}

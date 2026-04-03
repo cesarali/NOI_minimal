@@ -1,0 +1,7 @@
+{
+  "defaults": {
+    "agent_id": "openai_default",
+    "chat_engine_id": "chat_default",
+    "museum_id": "noi_default"
+  }
+}

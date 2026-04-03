@@ -1,0 +1,27 @@
+{
+  "id": "chat_default",
+  "name": "Chat Default",
+  "description": "Default chat loop profile for SSE tool chat.",
+  "version": "1.0.0",
+  "enabled": true,
+  "tags": ["default", "chat"],
+  "created_at": "2026-02-12T00:00:00Z",
+  "updated_at": "2026-02-12T00:00:00Z",
+  "max_iters": 8,
+  "sse_chunk_size": 500,
+  "debug_traces": false,
+  "quote_tool_lists_verbatim": true,
+  "assistant_style_suffix": "When a tool returns a list, quote that list verbatim first, then add a brief explanation.",
+  "timeouts": {
+    "provider_timeout_ms": 120000
+  },
+  "defaults": {
+    "stream": "mcp_v2"
+  },
+  "metadata": {
+    "greeter_lines": [
+      "Hello! I'm the NOI copilot (tool-enabled).",
+      "I can search ArtBench/Wikidata/Joins via tools."
+    ]
+  }
+}

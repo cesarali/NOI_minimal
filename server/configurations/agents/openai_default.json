@@ -1,0 +1,28 @@
+{
+  "id": "openai_default",
+  "name": "OpenAI Default",
+  "description": "Balanced OpenAI Responses profile for NOI tool chat.",
+  "version": "1.0.0",
+  "enabled": true,
+  "tags": [
+    "default",
+    "openai",
+    "responses"
+  ],
+  "created_at": "2026-02-12T00:00:00Z",
+  "updated_at": "2026-02-13T06:14:35Z",
+  "metadata": {
+    "owner": "noi-team",
+    "greeter_lines": [
+      "Hello! I'm the NOI copilot (tool-enabled).",
+      "I can search ArtBench/Wikidata/Joins via tools and much much more "
+    ]
+  },
+  "kind": "agent",
+  "provider": "openai_responses",
+  "model": "gpt-4o-mini",
+  "temperature": 0.3,
+  "system_prompt_base": "You are a helpful NOI copilot. Use tools when needed to answer with concrete, verifiable art information.",
+  "strict_tools": false,
+  "max_output_tokens": null
+}
